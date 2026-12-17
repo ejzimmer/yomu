@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>yomu settings</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <form class="settings">
+      <label for="api-key">Jimaku API key</label>
+      <input
+        id="api-key"
+        type="password"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <p class="help">
+        Make one on your
+        <a href="https://jimaku.cc/account" target="_blank" rel="noreferrer"
+          >Jimaku account page</a
+        >. It's kept in this browser only.
+      </p>
+      <button type="submit">Save</button>
+      <output class="saved" hidden>Saved</output>
+    </form>
+    <script type="module" src="options.js"></script>
+  </body>
+</html>
