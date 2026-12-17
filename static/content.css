@@ -1,0 +1,112 @@
+.yomu-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  container-type: size;
+  z-index: 2147483646;
+}
+
+.yomu-overlay-text {
+  position: absolute;
+  inset: auto 5% 7% 5%;
+  color: white;
+  font-family: 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', sans-serif;
+  font-size: 5.5cqh;
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: center;
+  white-space: pre-line;
+  text-shadow:
+    0 0 0.12em black,
+    0 0 0.12em black,
+    0 0.05em 0.2em black;
+}
+
+.yomu-controls {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 2147483647;
+  display: grid;
+  justify-items: end;
+  gap: 0.5rem;
+  font:
+    14px/1.4 system-ui,
+    sans-serif;
+  color: white;
+}
+
+.yomu-controls button {
+  font: inherit;
+  color: inherit;
+  background: #ffffff22;
+  border: 1px solid #ffffff55;
+  border-radius: 0.4rem;
+  padding: 0.2rem 0.6rem;
+  cursor: pointer;
+}
+
+.yomu-controls .yomu-toggle {
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  background: #000000aa;
+}
+
+.yomu-toggle[data-status='synced'] {
+  border-color: #7ddc8f;
+}
+
+.yomu-toggle[data-status='needs-api-key'],
+.yomu-toggle[data-status='not-found'],
+.yomu-toggle[data-status='unsynced'],
+.yomu-toggle[data-status='failed'] {
+  border-color: #f0a35e;
+}
+
+.yomu-panel {
+  display: grid;
+  gap: 0.5rem;
+  width: 20rem;
+  padding: 0.8rem;
+  border-radius: 0.6rem;
+  background: #000000dd;
+}
+
+.yomu-panel[hidden] {
+  display: none;
+}
+
+.yomu-status {
+  margin: 0;
+}
+
+.yomu-field {
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr);
+  justify-items: start;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.yomu-field select {
+  width: 100%;
+  font: inherit;
+}
+
+.yomu-overlay-text rt {
+  font-size: 0.5em;
+}
+
+.yomu-nudge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.yomu-nudge output {
+  min-width: 3.5rem;
+  text-align: center;
+}
